@@ -1,0 +1,2 @@
+# About Us
+Hey! I am a web developer. They work closely with other Web Developers, Graphic Designers and Programmers to create websites that fulfill both the technical and design needs of their clients. Their job is to code web applications and update them periodically to meet new design trends or security standards.
